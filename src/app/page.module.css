@@ -1,0 +1,120 @@
+/* Tổng thể trang */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Lưới sản phẩm - Tự động chia cột đều nhau */
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Thẻ sản phẩm */
+.productCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  position: relative;
+}
+
+.productCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  border-color: #ee4d2d;
+}
+
+/* Khung chứa ảnh để ảnh luôn cân đối */
+.imageWrapper {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.productImg {
+  object-fit: contain !important; /* Giúp ảnh không bị méo */
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Thông tin sản phẩm */
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.productName h5 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.4;
+  height: 42px; /* Giới hạn 2 dòng chữ */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+}
+
+/* Đánh giá và số lượng bán */
+.productRating {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.productRating span:first-child {
+  color: #ffc107; /* Màu vàng của sao */
+}
+
+.productRating span:last-child {
+  color: #757575;
+}
+
+/* Giá tiền */
+.productPrice {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5px;
+}
+
+.price {
+  color: #ee4d2d; /* Màu đỏ thương hiệu */
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  color: #9e9e9e;
+  font-size: 13px;
+}
+
+/* Thanh kho hàng (Stock Bar) */
+.stockBar {
+  width: 100%;
+  height: 8px;
+  background: #f1f1f1;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.stockProgress {
+  height: 100%;
+  background: linear-gradient(90deg, #ff5722, #ff9900);
+  border-radius: 10px;
+}

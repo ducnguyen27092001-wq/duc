@@ -1,0 +1,213 @@
+.footer {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #e0e0e0;
+  margin-top: 60px;
+  position: relative;
+}
+
+/* Thêm hiệu ứng đường viền trên cùng */
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #ff6b6b, #ff8e53, #ff6b6b);
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 40px;
+}
+
+/* Tiêu đề mỗi cột */
+.footerSection h3 {
+  color: #ff6b6b;
+  margin-bottom: 20px;
+  font-size: 18px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* Gạch chân tiêu đề */
+.footerSection h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, #ff6b6b, #ff8e53);
+}
+
+/* Màu chữ mô tả */
+.footerSection p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #b0b0b0;
+}
+
+/* Màu link */
+.footerSection a {
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.footerSection a:hover {
+  color: #ff6b6b;
+  transform: translateX(5px);
+}
+
+/* Social Links - màu sắc */
+.socialLinks {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.socialLinks a {
+  background: rgba(255, 107, 107, 0.2);
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #b0b0b0;
+  transition: background 0.3s; /* Chỉ giữ transition màu nền */
+
+}
+
+.socialLinks a:hover {
+  background: #ff6b6b;
+  color: white;
+}
+.socialBtn {
+  background: rgba(255, 107, 107, 0.2);
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 14px;
+  border: none;
+  color: #b0b0b0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.socialBtn:hover {
+  background: #ff6b6b;
+  color: white;
+}
+/* Thông tin liên hệ - màu sắc */
+.contactInfo {
+  margin-top: 10px;
+}
+
+.contactItem {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+  transition: transform 0.3s;
+}
+
+.contactItem:hover {
+  transform: translateX(5px);
+}
+
+.contactItem span {
+  font-size: 20px;
+  min-width: 30px;
+}
+
+.contactItem strong {
+  display: block;
+  color: #ff8e53;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.contactItem p {
+  margin: 0;
+  font-size: 13px;
+  color: #b0b0b0;
+}
+
+/* Bản đồ */
+.mapContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px 20px;
+}
+
+.mapContainer iframe {
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Footer Bottom */
+.footerBottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.footerBottom p {
+  color: #b0b0b0;
+}
+
+/* Phương thức thanh toán */
+.paymentMethods {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.paymentMethods span {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.paymentMethods span:hover {
+  background: #ff6b6b;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footerContent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+  }
+  
+  .footerBottom {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .mapContainer {
+    padding: 0 20px 20px;
+  }
+}
